@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ffe0ec,#ffc4d6,#f9a8d4);
+    color:#7a2949;
+    overflow-x:hidden;
+    scroll-behavior:smooth;
+}
+
+.slide{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:35px 20px;
+    position:relative;
+    overflow:hidden;
+}
+
+.slide:nth-child(even){
+    background:linear-gradient(135deg,#ffe6f0,#fff0f5,#ffc9de);
+}
+
+h1,h2{
+    font-family:'Dancing Script',cursive;
+}
+
+h1{
+    font-size:clamp(3rem,9vw,5rem);
+    color:#c2185b;
+    margin-bottom:20px;
+}
+
+h2{
+    font-size:clamp(2.5rem,7vw,4rem);
+    margin-bottom:25px;
+    color:#d63384;
+}
+
+p{
+    font-size:1.1rem;
+    line-height:1.9;
+    max-width:650px;
+}
+
+button{
+    border:none;
+    background:#e91e63;
+    color:white;
+    padding:15px 30px;
+    font-size:1rem;
+    border-radius:30px;
+    margin-top:30px;
+    cursor:pointer;
+    box-shadow:0 5px 15px #d6338455;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+    background:#c2185b;
+}
+
+.heart{
+    font-size:80px;
+    animation:heartbeat 1.4s infinite;
+    margin:20px;
+}
+
+@keyframes heartbeat{
+    0%,100%{transform:scale(1)}
+    50%{transform:scale(1.2)}
+}
+
+.floating{
+    position:absolute;
+    animation:float 5s infinite ease-in-out;
+    pointer-events:none;
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0) rotate(0deg)}
+    50%{transform:translateY(-30px) rotate(10deg)}
+}
+
+.petals{
+    position:fixed;
+    top:-40px;
+    font-size:20px;
+    animation:fall linear forwards;
+    pointer-events:none;
+    z-index:10;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+.card{
+    background:#ffffffbb;
+    border-radius:30px;
+    padding:35px 25px;
+    max-width:700px;
+    width:100%;
+    box-shadow:0 10px 35px #a52a5b22;
+    backdrop-filter:blur(5px);
+}
+
+.bear{
+    font-size:100px;
+    animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{transform:translateY(0)}
+    50%{transform:translateY(-15px)}
+}
+
+.love-list{
+    list-style:none;
+    margin-top:20px;
+}
+
+.love-list li{
+    margin:14px;
+    background:#fff7fa;
+    padding:15px;
+    border-radius:20px;
+    font-size:1.05rem;
+}
+
+footer{
+    font-family:'Dancing Script',cursive;
+    font-size:2rem;
+    margin-top:30px;
+}
+
+.small{
+    margin-top:25px;
+    opacity:.8;
+    font-size:.9rem;
+}
+
+.stars{
+    font-size:25px;
+    letter-spacing:10px;
+    animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+    from{opacity:.4}
+    to{opacity:1}
+}
+
+#finalMessage{
+    display:none;
+    margin-top:25px;
+    font-family:'Dancing Script',cursive;
+    font-size:2.4rem;
+    color:#c2185b;
+    animation:fade .8s ease;
+}
+
+@keyframes fade{
+    from{opacity:0;transform:translateY(20px)}
+    to{opacity:1;transform:translateY(0)}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- DIAPOSITIVA 1 -->
+<section class="slide">
+
+    <span class="floating" style="top:10%;left:10%;font-size:40px">🌷</span>
+    <span class="floating" style="top:20%;right:10%;font-size:35px">💕</span>
+    <span class="floating" style="bottom:15%;left:15%;font-size:35px">🦋</span>
+    <span class="floating" style="bottom:10%;right:15%;font-size:40px">🌸</span>
+
+    <div class="heart">❤️</div>
+
+    <h1>Hola, mi niña bonita de ojitos cafes...</h1>
+
+    <p>
+        Hice algo pequeñito, pero con un cariño enorme.
+        No es solamente una página, son algunas palabras
+        que quería regalarte de una manera diferente.
+    </p>
+
+    <button onclick="goToSlide(1)">Tengo algo que decirte 💌</button>
+
+</section>
+
+<!-- DIAPOSITIVA 2 -->
+<section class="slide">
+
+    <div class="card">
+
+        <div class="bear">🐻💗</div>
+<h2>¿Sabes algo?</h2>
+
+        <p>
+            A veces me pongo a pensar en lo bonito que es coincidir
+            con alguien en este mundo tan grande.
+            Entre tantas personas, tantos caminos y tantas historias,
+            tuve la suerte de encontrarme contigo.
+        </p>
+
+        <p style="margin-top:20px">
+            Y aunque quizás no siempre encuentre las palabras perfectas,
+            hay algo que nunca me cuesta sentir:
+            lo mucho que significas para mí.
+        </p>
+
+        <button onclick="goToSlide(2)">Continúa 💗</button>
+
+    </div>
+
+</section>
+
+<!-- DIAPOSITIVA 3 -->
+<section class="slide">
+
+    <h2>Si pudiera regalarte algo...</h2>
+
+    <div class="card">
+
+        <p>
+            No te regalaría solamente flores,
+            porque las flores se marchitan (por eso te doy las artificiales) haha ntc.
+        </p>
+
+        <p style="margin-top:20px">
+            Te regalaría momentos en los que nunca dudes de lo valiosa
+            que eres, días llenos de risas, tranquilidad cuando
+            todo se vuelva complicado y motivos para sonreír
+            incluso en los días más sencillos.
+        </p>
+
+        <div class="bear" style="margin-top:20px">🌷🧸🌷</div>
+
+        <p>
+            Porque mereces cosas bonitas, no solamente hoy,
+            sino en cada etapa de tu vida.
+        </p>
+
+        <button onclick="goToSlide(3)">Hay más... ✨</button>
+
+    </div>
+
+</section>
+
+<!-- DIAPOSITIVA 4 -->
+<section class="slide">
+
+    <h2>Pequeñas cosas que hacen grande nuestro cariño</h2>
+
+    <div class="card">
+
+        <ul class="love-list">
+            <li>💗 Tu manera de hacer especial hasta un día normal.</li>
+            <li>🌸 Las pequeñas cosas que haces sin darte cuenta.</li>
+            <li>🫶 Cada momento en el que podemos ser nosotros mismos.</li>
+            <li>🌙 Las conversaciones, las risas y los recuerdos que vamos construyendo.</li>
+            <li>✨ La ilusión de seguir compartiendo momentos bonitos.</li>
+        </ul>
+
+        <button onclick="goToSlide(4)">Una última cosita 🥹</button>
+
+    </div>
+
+</section>
+
+<!-- DIAPOSITIVA 5 -->
+<section class="slide">
+
+    <div class="stars">✨ ⭐️ ✨</div>
+
+    <h2>Mi lugar favorito...</h2>
+
+    <div class="card">
+
+        <p>
+            No sé qué nos depara el futuro, ni cuántas vueltas dará la vida,
+            pero hoy quiero que sepas que disfruto tenerte en mi presente.
+        </p>
+
+        <p style="margin-top:25px">
+            Quiero seguir aprendiendo de ti, compartir sonrisas,
+            celebrar tus logros, acompañarte en tus días difíciles
+            y disfrutar contigo aquellas cosas que parecen pequeñas,
+            pero que terminan siendo recuerdos enormes.
+        </p>
+
+        <div class="bear">🐻‍❄️💞</div>
+
+        <p>
+            Gracias por ser parte de mi historia creeme que nunca me arrepentiria de averte conocido fuiste la persona que iso un gran cambio en mi vida.
+        </p>
+
+        <button onclick="showFinal()">Abrir mi última carta 💌</button>
+
+        <div id="finalMessage">
+            Te quiero mushísimo mi lau ❤️<br>
+            y esto es sólo una pequeña muestra de ello.
+            <div class="bear">🐻🌹🐻</div>
+        </div>
+
+    </div>
+
+    <footer>Con muchísimo cariño ❤️</footer>
+
+</section>
+
+<script>
+
+function goToSlide(index){
+    const slides=document.querySelectorAll('.slide');
+    slides[index].scrollIntoView({behavior:'smooth'});
+}
+
+function showFinal(){
+    const message=document.getElementById('finalMessage');
+    message.style.display='block';
+    createBurst();
+}
+
+function createBurst(){
+    for(let i=0;i<25;i++){
+        setTimeout(()=>{
+            const heart=document.createElement('div');
+            heart.className='petals';
+            heart.innerHTML=['❤️','💕','🌸','💗','✨','🌷'][Math.floor(Math.random()*6)];
+            heart.style.left=Math.random()*100+'vw';
+            heart.style.animationDuration=(3+Math.random()*4)+'s';
+            heart.style.fontSize=(15+Math.random()*25)+'px';
+            document.body.appendChild(heart);
+
+            setTimeout(()=>heart.remove(),7000);
+        },i*100);
+    }
+}
+setInterval(()=>{
+    const petal=document.createElement('div');
+    petal.className='petals';
+    petal.innerHTML=['🌸','💗','💕','🌷'][Math.floor(Math.random()*4)];
+    petal.style.left=Math.random()*100+'vw';
+    petal.style.animationDuration=(5+Math.random()*5)+'s';
+    petal.style.fontSize=(15+Math.random()*15)+'px';
+    document.body.appendChild(petal);
+    setTimeout(()=>petal.remove(),10000);
+},700);
+
+</script>
+
+</body>
+</html>
